@@ -1,0 +1,32 @@
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.column-title {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.timeline-card {
+  margin-bottom: 1rem;
+}
+
+.period {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.org {
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.bullet-list {
+  padding-left: 1.2rem;
+  color: var(--text-muted);
+  display: grid;
+  gap: 0.4rem;
+}
